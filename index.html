@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelForge</title>
+<meta name="description" content="ReelForge — an internal tool that edits short clips and publishes them to its owner's own Instagram and YouTube accounts.">
+<style>
+:root { --bg: #0d0e12; --card: #16181f; --line: #262934; --text: #e9eaf0; --muted: #9a9db0; --accent: #ff4d6d; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+header.wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 28px; padding-bottom: 28px; }
+.brand { color: var(--text); font-weight: 800; letter-spacing: -.02em; font-size: 20px; }
+nav a { color: var(--muted); margin-left: 22px; font-size: 15px; }
+.hero { padding: 48px 0 32px; }
+.eyebrow { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: 13px; margin: 0 0 12px; }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 20px; }
+.lead { font-size: 19px; color: #c9cbd8; max-width: 680px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 16px 0 40px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.card h2 { font-size: 18px; margin: 0 0 10px; }
+.card p, .card ul { margin: 0; color: #c9cbd8; font-size: 15.5px; }
+.card ul { padding-left: 18px; }
+.contact { border-top: 1px solid var(--line); padding: 32px 0 48px; }
+.contact h2 { margin: 0 0 8px; font-size: 20px; }
+.muted { color: var(--muted); }
+footer.wrap { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 22px; padding-bottom: 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./">ReelForge</a>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Internal tool</p>
+    <h1>Short clips, edited and posted for our own channels.</h1>
+    <p class="lead">ReelForge is a private tool run by one editor on his own computer. It takes short video clips that our team picked, edits them into vertical reels, sends each edit for human approval, and then publishes the approved reels to <strong>our own</strong> Instagram accounts and YouTube channels.</p>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>What it does</h2>
+      <ul>
+        <li>Reads new clips from our own Google Drive folder.</li>
+        <li>Edits each clip into a vertical reel (captions, titles, music).</li>
+        <li>Sends every edit to the owner on Telegram for approval.</li>
+        <li>Posts approved reels to our own Instagram and YouTube accounts.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Who uses it</h2>
+      <p>Only the owner and his team. ReelForge is not offered to the public, has no sign-up, and never acts on anyone else's accounts. Nothing is posted without a person approving it first.</p>
+    </div>
+    <div class="card">
+      <h2>Accounts it connects to</h2>
+      <p><strong>Google</strong> (Drive, Sheets and YouTube) and <strong>Meta</strong> (Facebook Pages and Instagram), always signed in as our own accounts, only to read our clips and publish our reels.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Questions about ReelForge: <a href="mailto:lovebeats567@gmail.com">lovebeats567@gmail.com</a></p>
+    <p><a href="privacy.html">Read the privacy policy →</a></p>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 ReelForge</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
